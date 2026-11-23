@@ -87,4 +87,4 @@ I build personal assistants, creator workflows and interactive web experiences�
 
 [小红书 / Xiaohongshu](https://www.xiaohongshu.com/user/profile/6003ec8000000000010011b2) — I share how I build and use these tools, in Chinese.
 
-<sub><!--stats:start-->28 projects · 133 stars · all built in 2026<!--stats:end--></sub>
+<sub><!--stats:start-->28 projects · 134 stars · all built in 2026<!--stats:end--></sub>
