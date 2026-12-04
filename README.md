@@ -34,11 +34,11 @@ I build personal assistants, creator workflows and interactive web experiences�
 <p><a href="https://github.com/manwithshit/ui-gate">Source</a> · <a href="https://github.com/manwithshit/ui-gate#cases">View cases</a></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/manwithshit/yichi-pond-demo">Yichi · A Pocket Koi Pond</a></h3>
-<p><a href="https://manwithshit.github.io/yichi-pond-demo/"><img src="https://raw.githubusercontent.com/manwithshit/yichi-pond-demo/main/assets/readme/hero.webp" width="100%" alt="Yichi · A Pocket Koi Pond — project cover"></a></p>
-<p>Feed koi, ripple the water and take a focus break. Built with Tripo models and Three.js.</p>
-<p><sub>Three.js · Tripo · Interactive Web</sub></p>
-<p><a href="https://github.com/manwithshit/yichi-pond-demo">Source</a> · <a href="https://manwithshit.github.io/yichi-pond-demo/">Live demo</a></p>
+<h3><a href="https://github.com/manwithshit/route-map-studio">Route Map Studio</a></h3>
+<p><a href="https://github.com/manwithshit/route-map-studio/blob/main/README.en.md#12-themes"><img src="https://raw.githubusercontent.com/manwithshit/route-map-studio/main/assets/readme/hero-en.webp" width="100%" alt="Frames from route animations in storybook, night city and miniature styles"></a></p>
+<p>Pick stops on a map and watch a 3D route follow the roads between them. Export it locally as a 1080p MP4.</p>
+<p><sub>Remotion · MapLibre · Three.js</sub></p>
+<p><a href="https://github.com/manwithshit/route-map-studio">Source</a> · <a href="https://github.com/manwithshit/route-map-studio/blob/main/README.en.md#12-themes">Explore 12 styles</a></p>
 </td>
 </tr>
 <tr>
@@ -78,6 +78,7 @@ I build personal assistants, creator workflows and interactive web experiences�
 
 ### Interactive experiments & everyday tools
 
+- [Yichi · A Pocket Koi Pond](https://github.com/manwithshit/yichi-pond-demo) — Feed koi, ripple the water and take a focus break. [Play on your phone](https://manwithshit.github.io/yichi-pond-demo/)
 - [Yingxian Pagoda](https://github.com/manwithshit/yingxian-pagoda-vibe-coding) — A five-chapter tour and joinery interaction. [Live demo](https://manwithshit.github.io/yingxian-pagoda-vibe-coding/)
 - [iPhone Voice Clipboard](https://github.com/manwithshit/iphone-voice-clipboard) — Speak, then paste the transcription.
 

@@ -34,11 +34,11 @@
 <p><a href="https://github.com/manwithshit/ui-gate">源码</a> · <a href="https://github.com/manwithshit/ui-gate#cases">查看案例</a></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/manwithshit/yichi-pond-demo">一池 · 手机里的锦鲤池</a></h3>
-<p><a href="https://manwithshit.github.io/yichi-pond-demo/"><img src="https://raw.githubusercontent.com/manwithshit/yichi-pond-demo/main/assets/readme/hero.webp" width="100%" alt="一池 · 手机里的锦鲤池 — 项目封面"></a></p>
-<p>划水、投喂、布景，再开一段专注时间。用 Tripo 模型与 Three.js 做成可玩的手机鱼池。</p>
-<p><sub>Three.js · Tripo · Interactive Web</sub></p>
-<p><a href="https://github.com/manwithshit/yichi-pond-demo">源码</a> · <a href="https://manwithshit.github.io/yichi-pond-demo/">在线体验</a></p>
+<h3><a href="https://github.com/manwithshit/route-map-studio">路线地图工作台</a></h3>
+<p><a href="https://github.com/manwithshit/route-map-studio#12-套风格"><img src="https://raw.githubusercontent.com/manwithshit/route-map-studio/main/assets/readme/hero.webp" width="100%" alt="绘本卡通、夜色山城和微缩模型三种风格的路线动画成片截图"></a></p>
+<p>在地图上选好沿途地点，让 3D 路线沿真实道路展开，再把动画导出为 1080p MP4。</p>
+<p><sub>Remotion · MapLibre · Three.js</sub></p>
+<p><a href="https://github.com/manwithshit/route-map-studio">源码</a> · <a href="https://github.com/manwithshit/route-map-studio#12-套风格">看 12 套风格</a></p>
 </td>
 </tr>
 <tr>
@@ -78,6 +78,7 @@
 
 ### 交互实验与日常工具
 
+- [一池 · 手机里的锦鲤池](https://github.com/manwithshit/yichi-pond-demo) — 划水、投喂、布景，再开一段专注时间。[在线试玩](https://manwithshit.github.io/yichi-pond-demo/)
 - [应县木塔](https://github.com/manwithshit/yingxian-pagoda-vibe-coding) — 五章巡塔与榫卯互动。 [在线体验](https://manwithshit.github.io/yingxian-pagoda-vibe-coding/)
 - [iPhone Voice Clipboard](https://github.com/manwithshit/iphone-voice-clipboard) — 说完话，文字进入剪贴板。
 
